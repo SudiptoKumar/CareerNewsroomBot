@@ -5682,6 +5682,8 @@ def self_test():
         }
         original_token = TELEGRAM_BOT_TOKEN
         globals()["TELEGRAM_BOT_TOKEN"] = "self-test-token"
+        original_sweep_cap = DEADLINE_SWEEP_MAX_UPDATES_PER_RUN
+        globals()["DEADLINE_SWEEP_MAX_UPDATES_PER_RUN"] = len(STATE.get("events", {})) + 1
         sweep = expire_published_jobs()
         assert sweep["updated"] >= 1
         assert STATE["events"]["expiry-self-test"]["status"] == "expired"
@@ -5695,6 +5697,7 @@ def self_test():
     finally:
         globals()["telegram_call"] = original_telegram_call
         globals()["TELEGRAM_BOT_TOKEN"] = original_token
+        globals()["DEADLINE_SWEEP_MAX_UPDATES_PER_RUN"] = original_sweep_cap
         # Restore the exact in-memory state after the expiry test.
         STATE.clear(); STATE.update(state_before)
         if original_state_file_text is None:
