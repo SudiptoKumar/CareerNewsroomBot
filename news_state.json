@@ -8827,7 +8827,7 @@
       "bba_mba_target_score": 37,
       "event_id": "b1f919da6ae69059af5abeee",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-18T17:34:16.322967+06:00",
       "last_seen": "2026-11-18T17:34:16.322973+06:00",
       "posted_at": "2026-11-18T17:34:29.912311+06:00",
@@ -8932,7 +8932,7 @@
       "bba_mba_target_score": 36,
       "event_id": "4acb9b7aa66aa5a5122a6250",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-18T17:34:16.479449+06:00",
       "last_seen": "2026-11-18T17:34:16.479454+06:00",
       "posted_at": "2026-11-18T17:34:35.844371+06:00",
@@ -8988,7 +8988,7 @@
       "bba_mba_target_score": 100,
       "event_id": "d51ab29fd6f05c68c60ee187",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-18T17:34:16.491671+06:00",
       "last_seen": "2026-11-18T17:34:16.491677+06:00",
       "posted_at": "2026-11-18T17:34:38.867927+06:00",
@@ -9044,7 +9044,7 @@
       "bba_mba_target_score": 71,
       "event_id": "2eefadf116196d90cb380869",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-18T17:34:16.507030+06:00",
       "last_seen": "2026-11-18T17:34:16.507035+06:00",
       "posted_at": "2026-11-18T17:34:40.346807+06:00",
@@ -9195,7 +9195,7 @@
       "bba_mba_target_score": 27,
       "event_id": "df6d1f4559006b8e94f6360c",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-19T02:21:26.615238+06:00",
       "last_seen": "2026-11-19T02:21:26.615245+06:00",
       "posted_at": "2026-11-19T02:21:46.774302+06:00",
@@ -9349,7 +9349,7 @@
       "bba_mba_target_score": 46,
       "event_id": "01ca3db31d8c04d67972f1bc",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-19T02:21:26.755970+06:00",
       "last_seen": "2026-11-19T02:21:26.755975+06:00",
       "posted_at": "2026-11-19T02:21:42.374987+06:00",
@@ -9405,7 +9405,7 @@
       "bba_mba_target_score": 39,
       "event_id": "13745df2dcce7313e936db0a",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-19T02:21:26.888760+06:00",
       "last_seen": "2026-11-19T02:21:26.888766+06:00",
       "posted_at": "2026-11-19T02:21:40.908197+06:00",
@@ -10358,7 +10358,7 @@
       "bba_mba_target_score": 29,
       "event_id": "0f259c2659f09adc13a5d6cb",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-20T02:27:10.856564+06:00",
       "last_seen": "2026-11-20T02:27:10.856569+06:00",
       "posted_at": "2026-11-20T02:27:42.433134+06:00",
@@ -10414,7 +10414,7 @@
       "bba_mba_target_score": 96,
       "event_id": "d4c36d56abae5cd8c72ff4b1",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-20T02:27:10.869769+06:00",
       "last_seen": "2026-11-20T02:27:10.869774+06:00",
       "posted_at": "2026-11-20T02:27:26.268046+06:00",
@@ -10941,7 +10941,7 @@
       "bba_mba_target_score": 34,
       "event_id": "743a38e132c889fd2bc2689d",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-21T01:57:42.152263+06:00",
       "last_seen": "2026-11-21T01:57:42.152270+06:00",
       "posted_at": "2026-11-21T01:57:44.028618+06:00",
@@ -11053,7 +11053,7 @@
       "bba_mba_target_score": 66,
       "event_id": "b93a558412bd405013cbbdf4",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-21T16:52:44.143548+06:00",
       "last_seen": "2026-11-21T16:52:44.143555+06:00",
       "posted_at": "2026-11-21T16:52:50.147170+06:00",
@@ -14423,7 +14423,7 @@
       "bba_mba_target_score": 82,
       "event_id": "c9ea7b6f93c9a8b8b5389002",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-11-24T19:31:47.119714+06:00",
       "last_seen": "2026-11-24T19:31:47.119717+06:00",
       "posted_at": "2026-11-24T19:31:54.059892+06:00",
@@ -21836,7 +21836,7 @@
       "bba_mba_target_score": 64,
       "event_id": "8ab7c9bd6937bc997f1c1f5e",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-12-05T17:57:01.291235+06:00",
       "last_seen": "2026-12-05T17:57:01.291245+06:00",
       "posted_at": "2026-12-05T17:57:35.418957+06:00",
@@ -23568,7 +23568,7 @@
       "bba_mba_target_score": 49,
       "event_id": "169db61696509ef82e6b2aa5",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-12-06T02:27:51.343700+06:00",
       "last_seen": "2026-12-06T02:27:51.343705+06:00",
       "posted_at": "2026-12-06T02:29:30.265071+06:00",
@@ -27903,7 +27903,7 @@
       "bba_mba_target_score": 25,
       "event_id": "4a7da5775ba44339bbe1d411",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-12-09T00:03:13.826401+06:00",
       "last_seen": "2026-12-09T00:03:13.826412+06:00",
       "posted_at": "2026-12-09T00:03:36.015027+06:00",
@@ -27959,7 +27959,7 @@
       "bba_mba_target_score": 80,
       "event_id": "b5957d965d87c4d924ddb87b",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-12-09T00:03:13.839623+06:00",
       "last_seen": "2026-12-09T00:03:13.839629+06:00",
       "posted_at": "2026-12-09T00:03:23.945499+06:00",
@@ -28068,7 +28068,7 @@
       "bba_mba_target_score": 40,
       "event_id": "eba01ea90eb8b52e13232c4b",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-12-09T00:03:13.861316+06:00",
       "last_seen": "2026-12-09T00:03:13.861322+06:00",
       "posted_at": "2026-12-09T00:03:39.017672+06:00",
@@ -28536,7 +28536,7 @@
       "bba_mba_target_score": 88,
       "event_id": "8b5ffe2be2ace786e6d37152",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-12-09T11:30:21.601069+06:00",
       "last_seen": "2026-12-09T11:30:21.601078+06:00",
       "posted_at": "2026-12-09T11:30:28.422454+06:00",
@@ -29141,7 +29141,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-10T02:33:10.735755+06:00",
-      "last_seen": "2026-12-18T23:38:03.025060+06:00"
+      "last_seen": "2026-12-19T03:50:54.914942+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15546": {
       "title": "Secondary School: Assistant Teacher (Bangla)",
@@ -29181,7 +29181,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-10T02:33:10.844415+06:00",
-      "last_seen": "2026-12-18T23:38:02.398985+06:00"
+      "last_seen": "2026-12-19T03:50:54.560197+06:00"
     },
     "bdjobs.com/h/details/1558046?ln=1": {
       "title": "Sr. Executive / Executive, Sales & Operations",
@@ -29397,7 +29397,7 @@
       "bba_mba_target_score": 46,
       "event_id": "67ae22404c357d901c00ba45",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-12-10T02:33:11.037140+06:00",
       "last_seen": "2026-12-10T02:33:11.037146+06:00",
       "posted_at": "2026-12-10T02:33:22.694384+06:00",
@@ -29761,7 +29761,7 @@
       "bba_mba_target_score": 80,
       "event_id": "c3f1a96dbbefc880dcef8c55",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-12-10T02:33:11.205888+06:00",
       "last_seen": "2026-12-10T15:22:04.155044+06:00",
       "posted_at": "2026-12-10T15:22:13.398893+06:00",
@@ -30599,7 +30599,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-10T15:22:03.994691+06:00",
-      "last_seen": "2026-12-18T23:38:03.365503+06:00"
+      "last_seen": "2026-12-19T03:50:54.846955+06:00"
     },
     "bdjobs.com/h/details/1565876?ln=1": {
       "title": "Auditor (Re-advertisement)",
@@ -30974,7 +30974,7 @@
       "bba_mba_target_score": 39,
       "event_id": "9b47735d828b01f51b489b4f",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-12-10T15:22:04.164753+06:00",
       "last_seen": "2026-12-10T15:22:04.164758+06:00",
       "posted_at": "2026-12-10T15:22:24.230091+06:00",
@@ -31180,7 +31180,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-11T11:46:40.018272+06:00",
-      "last_seen": "2026-12-14T03:16:25.395401+06:00"
+      "last_seen": "2026-12-19T03:50:54.491603+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15555": {
       "title": "Secondary School: Assistant Teacher Science (Biology)",
@@ -31220,7 +31220,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-11T11:46:40.181650+06:00",
-      "last_seen": "2026-12-14T03:16:25.257373+06:00"
+      "last_seen": "2026-12-19T03:50:55.199241+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15553": {
       "title": "Secondary School: Assistant Teacher (English)",
@@ -31260,7 +31260,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-11T11:46:40.302853+06:00",
-      "last_seen": "2026-12-14T03:16:25.925726+06:00"
+      "last_seen": "2026-12-19T03:50:54.373793+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15554": {
       "title": "Secondary School: Assistant Teacher (English)",
@@ -31300,7 +31300,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-11T11:46:40.488165+06:00",
-      "last_seen": "2026-12-14T03:16:25.195599+06:00"
+      "last_seen": "2026-12-19T03:50:55.131747+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15557": {
       "title": "Secondary School: Assistant Teacher (Business Studies)",
@@ -31340,7 +31340,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-11T11:46:40.784533+06:00",
-      "last_seen": "2026-12-14T03:16:25.068771+06:00"
+      "last_seen": "2026-12-19T03:50:55.272257+06:00"
     },
     "bdjobs.com/h/details/1565610?ln=1": {
       "title": "Business Development Intern",
@@ -39023,9 +39023,14 @@
       "bba_mba_target_score": 0,
       "event_id": "264f0949e6bb3163da0aa81b",
       "record_format": 4,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-15T17:57:53.902597+06:00",
-      "last_seen": "2026-12-18T23:38:02.869609+06:00"
+      "last_seen": "2026-12-19T03:50:54.674908+06:00",
+      "posted_at": "2026-12-19T03:50:58.794900+06:00",
+      "pipeline_version": "CareerNewsroom",
+      "deterministic_score": 0,
+      "ai_score": 0,
+      "final_score": 44.0
     },
     "alljobs.teletalk.com.bd?job_primary_id=15749": {
       "title": "Fire Officer",
@@ -39063,9 +39068,14 @@
       "bba_mba_target_score": 0,
       "event_id": "917ef5ffa2b3f1c78981c125",
       "record_format": 4,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-15T17:57:53.936444+06:00",
-      "last_seen": "2026-12-18T23:38:03.157335+06:00"
+      "last_seen": "2026-12-19T03:50:54.809519+06:00",
+      "posted_at": "2026-12-19T03:51:00.221026+06:00",
+      "pipeline_version": "CareerNewsroom",
+      "deterministic_score": 0,
+      "ai_score": 0,
+      "final_score": 44.0
     },
     "alljobs.teletalk.com.bd?job_primary_id=15744": {
       "title": "Officer (Instrument)",
@@ -39148,9 +39158,14 @@
       "bba_mba_target_score": 0,
       "event_id": "d48c6b4b163b5230a1fb5957",
       "record_format": 4,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-15T17:57:54.133270+06:00",
-      "last_seen": "2026-12-18T23:38:02.518218+06:00"
+      "last_seen": "2026-12-19T03:50:54.330818+06:00",
+      "posted_at": "2026-12-19T03:51:03.083340+06:00",
+      "pipeline_version": "CareerNewsroom",
+      "deterministic_score": 0,
+      "ai_score": 0,
+      "final_score": 44.0
     },
     "bdjobs.com/h/details/1566425?ln=1": {
       "title": "Executive/Senior Executive - Marketing & Sales",
@@ -40050,7 +40065,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-15T17:57:54.341000+06:00",
-      "last_seen": "2026-12-18T23:38:03.517263+06:00"
+      "last_seen": "2026-12-19T03:50:55.402018+06:00"
     },
     "bdjobs.com/h/details/1567423?ln=1": {
       "title": "International Education & Visa Processing Officer",
@@ -41681,7 +41696,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-16T11:56:00.723799+06:00",
-      "last_seen": "2026-12-18T23:38:03.534026+06:00"
+      "last_seen": "2026-12-19T03:50:55.417841+06:00"
     },
     "bdjobs.com/h/details/1568055?ln=1": {
       "title": "Marketing Executive (Field Sales)",
@@ -43998,7 +44013,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-17T18:48:22.280588+06:00",
-      "last_seen": "2026-12-18T23:38:03.461041+06:00"
+      "last_seen": "2026-12-19T03:50:55.346750+06:00"
     },
     "bdjobs.com/h/details/1568479?ln=1": {
       "title": "Junior Executive, Digital Marketing",
@@ -44103,7 +44118,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-17T18:48:22.324625+06:00",
-      "last_seen": "2026-12-18T23:38:03.479453+06:00"
+      "last_seen": "2026-12-19T03:50:55.386136+06:00"
     },
     "bdjobs.com/h/details/1568521?ln=1": {
       "title": "Research & Development (R&D) Executive, Academic Content",
@@ -44903,9 +44918,14 @@
       "bba_mba_target_score": 0,
       "event_id": "7af06a9d59f0e0462ddd5e82",
       "record_format": 4,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-18T01:41:30.458034+06:00",
-      "last_seen": "2026-12-18T23:38:02.623595+06:00"
+      "last_seen": "2026-12-19T03:50:54.629359+06:00",
+      "posted_at": "2026-12-19T03:51:04.547273+06:00",
+      "pipeline_version": "CareerNewsroom",
+      "deterministic_score": 0,
+      "ai_score": 0,
+      "final_score": 44.0
     },
     "alljobs.teletalk.com.bd?job_primary_id=15752": {
       "title": "Accountant",
@@ -45151,7 +45171,7 @@
       "bba_mba_target_score": 82,
       "event_id": "3f7379236f5cca2afebd34e3",
       "record_format": 4,
-      "status": "posted",
+      "status": "expired",
       "first_seen": "2026-12-18T01:41:31.888297+06:00",
       "last_seen": "2026-12-18T01:41:31.888303+06:00",
       "posted_at": "2026-12-18T01:42:34.645982+06:00",
@@ -45318,7 +45338,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T01:41:31.976192+06:00",
-      "last_seen": "2026-12-18T23:38:03.495944+06:00"
+      "last_seen": "2026-12-19T03:50:55.365000+06:00"
     },
     "bdjobs.com/h/details/1568642?ln=1": {
       "title": "Key Account Manager",
@@ -45591,7 +45611,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T01:41:32.155662+06:00",
-      "last_seen": "2026-12-18T23:38:03.615575+06:00"
+      "last_seen": "2026-12-19T03:50:55.461284+06:00"
     },
     "bdjobs.com/h/details/1568590?ln=1": {
       "title": "Executive - Customer Care & Sales (Female)",
@@ -46076,7 +46096,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T01:41:32.360859+06:00",
-      "last_seen": "2026-12-18T23:38:03.651214+06:00"
+      "last_seen": "2026-12-19T03:50:55.477643+06:00"
     },
     "bdjobs.com/h/details/1568699?ln=1": {
       "title": "Freelance Marketplace Bidder (Night Shift)",
@@ -46172,7 +46192,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T06:24:16.809260+06:00",
-      "last_seen": "2026-12-18T23:38:02.674062+06:00"
+      "last_seen": "2026-12-19T03:50:55.088540+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15759": {
       "title": "SA (Fieldman)",
@@ -46255,9 +46275,14 @@
       "bba_mba_target_score": 3,
       "event_id": "f2880da4983b958dc6305151",
       "record_format": 4,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-18T06:24:17.373222+06:00",
-      "last_seen": "2026-12-18T23:38:02.918260+06:00"
+      "last_seen": "2026-12-19T03:50:54.760309+06:00",
+      "posted_at": "2026-12-19T03:51:01.644398+06:00",
+      "pipeline_version": "CareerNewsroom",
+      "deterministic_score": 0,
+      "ai_score": 0,
+      "final_score": 44.0
     },
     "alljobs.teletalk.com.bd?job_primary_id=15758": {
       "title": "SA (Fieldman) (Temporary)",
@@ -46350,7 +46375,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T06:24:17.563625+06:00",
-      "last_seen": "2026-12-18T23:38:03.553367+06:00"
+      "last_seen": "2026-12-19T03:50:55.436253+06:00"
     },
     "bdjobs.com/h/details/1568712?ln=1": {
       "title": "Officer/ Executive- Supply Chain Management",
@@ -46400,7 +46425,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T06:24:17.685052+06:00",
-      "last_seen": "2026-12-18T23:38:03.632313+06:00"
+      "last_seen": "2026-12-19T03:50:55.497751+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15760": {
       "title": "Assistant Accounts Officer",
@@ -46440,7 +46465,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T15:23:13.844489+06:00",
-      "last_seen": "2026-12-18T23:38:03.311224+06:00"
+      "last_seen": "2026-12-19T03:50:54.442215+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15761": {
       "title": "Store Officer (Temporary)",
@@ -46525,7 +46550,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T15:23:14.262972+06:00",
-      "last_seen": "2026-12-18T23:38:02.973738+06:00"
+      "last_seen": "2026-12-19T03:50:55.042485+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15764": {
       "title": "Photographer",
@@ -46565,7 +46590,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T15:23:14.310533+06:00",
-      "last_seen": "2026-12-18T23:38:02.775867+06:00"
+      "last_seen": "2026-12-19T03:50:54.236864+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15765": {
       "title": "Senior Scientific Assistant",
@@ -46605,7 +46630,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T15:23:14.353373+06:00",
-      "last_seen": "2026-12-18T23:38:02.566502+06:00"
+      "last_seen": "2026-12-19T03:50:54.279684+06:00"
     },
     "bdjobs.com/h/details/1548819?ln=1": {
       "title": "Accountant",
@@ -46701,7 +46726,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T23:38:02.351829+06:00",
-      "last_seen": "2026-12-18T23:38:02.351843+06:00"
+      "last_seen": "2026-12-19T03:50:54.718611+06:00"
     },
     "alljobs.teletalk.com.bd?job_primary_id=15766": {
       "title": "Scientific Assistant",
@@ -46741,7 +46766,7 @@
       "record_format": 4,
       "status": "pending",
       "first_seen": "2026-12-18T23:38:02.723422+06:00",
-      "last_seen": "2026-12-18T23:38:02.723436+06:00"
+      "last_seen": "2026-12-19T03:50:54.995797+06:00"
     },
     "bdjobs.com/h/details/1568796?ln=1": {
       "title": "Marketing / Sales Executive",
@@ -82477,10 +82502,15 @@
       "posted_date": "2026-11-18",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-18T17:34:29.912341+06:00",
       "published_at": "2026-11-18T17:34:29.912343+06:00",
-      "message_id": 2496
+      "message_id": 2496,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:21.562391+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "bef9ff93c856de9a9e8056cd": {
       "event_id": "bef9ff93c856de9a9e8056cd",
@@ -82651,10 +82681,15 @@
       "posted_date": "2026-11-18",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-18T17:34:35.844400+06:00",
       "published_at": "2026-11-18T17:34:35.844402+06:00",
-      "message_id": 2500
+      "message_id": 2500,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:22.035695+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "e5977100417cf1561aa620ac": {
       "event_id": "e5977100417cf1561aa620ac",
@@ -82734,10 +82769,15 @@
       "posted_date": "2026-11-18",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-18T17:34:38.867956+06:00",
       "published_at": "2026-11-18T17:34:38.867958+06:00",
-      "message_id": 2502
+      "message_id": 2502,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:22.505645+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "2eefadf116196d90cb380869": {
       "event_id": "2eefadf116196d90cb380869",
@@ -82775,10 +82815,15 @@
       "posted_date": "2026-11-18",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-18T17:34:40.346835+06:00",
       "published_at": "2026-11-18T17:34:40.346837+06:00",
-      "message_id": 2503
+      "message_id": 2503,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:22.976622+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "ccb0106834d81e983bedc5b7": {
       "event_id": "ccb0106834d81e983bedc5b7",
@@ -83365,10 +83410,15 @@
       "posted_date": "2026-11-18",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-19T02:21:40.908223+06:00",
       "published_at": "2026-11-19T02:21:40.908227+06:00",
-      "message_id": 2517
+      "message_id": 2517,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:23.446807+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "01ca3db31d8c04d67972f1bc": {
       "event_id": "01ca3db31d8c04d67972f1bc",
@@ -83405,10 +83455,15 @@
       "posted_date": "2026-11-18",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-19T02:21:42.375014+06:00",
       "published_at": "2026-11-19T02:21:42.375017+06:00",
-      "message_id": 2518
+      "message_id": 2518,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:27.087302+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "a7e740049a45f960e6a3c006": {
       "event_id": "a7e740049a45f960e6a3c006",
@@ -83535,10 +83590,15 @@
       "posted_date": "2026-11-18",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-19T02:21:46.774329+06:00",
       "published_at": "2026-11-19T02:21:46.774331+06:00",
-      "message_id": 2521
+      "message_id": 2521,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:27.556930+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "b5871b0585d23d68c364d784": {
       "event_id": "b5871b0585d23d68c364d784",
@@ -84729,10 +84789,15 @@
       "posted_date": "2026-11-19",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-20T02:27:26.268062+06:00",
       "published_at": "2026-11-20T02:27:26.268064+06:00",
-      "message_id": 2551
+      "message_id": 2551,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:28.025792+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "f472571a6d734594d4bf28ed": {
       "event_id": "f472571a6d734594d4bf28ed",
@@ -85191,10 +85256,15 @@
       "posted_date": "2026-11-19",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-20T02:27:42.433148+06:00",
       "published_at": "2026-11-20T02:27:42.433149+06:00",
-      "message_id": 2562
+      "message_id": 2562,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:28.493545+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "defdb0f8a56ab9d7cbb9226e": {
       "event_id": "defdb0f8a56ab9d7cbb9226e",
@@ -85587,10 +85657,15 @@
       "posted_date": "2026-11-20",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-21T01:57:44.028649+06:00",
       "published_at": "2026-11-21T01:57:44.028651+06:00",
-      "message_id": 2571
+      "message_id": 2571,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:28.956734+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "433c9eecf47af3dca8687c8b": {
       "event_id": "433c9eecf47af3dca8687c8b",
@@ -85845,10 +85920,15 @@
       "posted_date": "2026-11-21",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-21T16:52:50.147196+06:00",
       "published_at": "2026-11-21T16:52:50.147198+06:00",
-      "message_id": 2577
+      "message_id": 2577,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:32.593725+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "e3c040c365c947059804fe90": {
       "event_id": "e3c040c365c947059804fe90",
@@ -90240,10 +90320,15 @@
       "posted_date": "2026-11-24",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-11-24T19:31:54.059924+06:00",
       "published_at": "2026-11-24T19:31:54.059926+06:00",
-      "message_id": 2679
+      "message_id": 2679,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:33.062166+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "b4d556b283b2f30130e12411": {
       "event_id": "b4d556b283b2f30130e12411",
@@ -98499,10 +98584,15 @@
       "posted_date": "2026-12-03",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-12-05T17:57:35.418987+06:00",
       "published_at": "2026-12-05T17:57:35.418990+06:00",
-      "message_id": 2877
+      "message_id": 2877,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:33.529715+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "d0ea17e198808a571a0c3ba6": {
       "event_id": "d0ea17e198808a571a0c3ba6",
@@ -98720,10 +98810,15 @@
       "posted_date": "2026-12-05",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-12-06T02:29:30.265103+06:00",
       "published_at": "2026-12-06T02:29:30.265105+06:00",
-      "message_id": 2883
+      "message_id": 2883,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:33.993933+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "d16dc225e4567f5c1ed68cb7": {
       "event_id": "d16dc225e4567f5c1ed68cb7",
@@ -102661,10 +102756,15 @@
       "posted_date": "2026-12-08",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-12-09T00:03:23.945528+06:00",
       "published_at": "2026-12-09T00:03:23.945531+06:00",
-      "message_id": 2986
+      "message_id": 2986,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:34.463671+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "857d9fb91e1aa3fd6eebb0da": {
       "event_id": "857d9fb91e1aa3fd6eebb0da",
@@ -102999,10 +103099,15 @@
       "posted_date": "2026-12-08",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-12-09T00:03:36.015057+06:00",
       "published_at": "2026-12-09T00:03:36.015060+06:00",
-      "message_id": 2994
+      "message_id": 2994,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:38.095159+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "49ab62320f6ceb9503a40e41": {
       "event_id": "49ab62320f6ceb9503a40e41",
@@ -103080,10 +103185,15 @@
       "posted_date": "2026-12-08",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-12-09T00:03:39.017699+06:00",
       "published_at": "2026-12-09T00:03:39.017702+06:00",
-      "message_id": 2996
+      "message_id": 2996,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:38.568289+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "eb91eb09407ac7a308701db3": {
       "event_id": "eb91eb09407ac7a308701db3",
@@ -103410,10 +103520,15 @@
       "posted_date": "2026-12-08",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-12-09T11:30:28.422486+06:00",
       "published_at": "2026-12-09T11:30:28.422487+06:00",
-      "message_id": 3005
+      "message_id": 3005,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:39.030944+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "0fc55d72ac2aa32629ae98f5": {
       "event_id": "0fc55d72ac2aa32629ae98f5",
@@ -104052,10 +104167,15 @@
       "posted_date": "2026-12-09",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-12-10T02:33:22.694410+06:00",
       "published_at": "2026-12-10T02:33:22.694413+06:00",
-      "message_id": 3022
+      "message_id": 3022,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:39.494430+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "3c69fa77adb7a68bcbd3f271": {
       "event_id": "3c69fa77adb7a68bcbd3f271",
@@ -104790,10 +104910,15 @@
       "posted_date": "2026-12-09",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-12-10T15:22:13.398922+06:00",
       "published_at": "2026-12-10T15:22:13.398924+06:00",
-      "message_id": 3041
+      "message_id": 3041,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:49:39.962324+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "998ea3c0c29a4814cf169545": {
       "event_id": "998ea3c0c29a4814cf169545",
@@ -105055,10 +105180,15 @@
       "posted_date": "2026-12-09",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-12-10T15:22:24.230118+06:00",
       "published_at": "2026-12-10T15:22:24.230120+06:00",
-      "message_id": 3048
+      "message_id": 3048,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:50:21.693778+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "3681d9ed29f3b6d8594fe97e": {
       "event_id": "3681d9ed29f3b6d8594fe97e",
@@ -112846,10 +112976,15 @@
       "posted_date": "2026-12-17",
       "deadline": "2026-12-18",
       "score": 0,
-      "status": "published",
+      "status": "expired",
       "selected_at": "2026-12-18T01:42:34.646011+06:00",
       "published_at": "2026-12-18T01:42:34.646014+06:00",
-      "message_id": 3254
+      "message_id": 3254,
+      "expiry_update_status": "expired_full",
+      "expired_at": "2026-12-19T03:50:22.167740+06:00",
+      "expired_apply_url_removed": true,
+      "expired_source_url_removed": true,
+      "expiry_error": ""
     },
     "24053579da05a0ef9a45e608": {
       "event_id": "24053579da05a0ef9a45e608",
@@ -114227,17 +114362,154 @@
       "selected_at": "2026-12-18T23:38:18.595637+06:00",
       "published_at": "2026-12-18T23:38:18.595639+06:00",
       "message_id": 3294
+    },
+    "264f0949e6bb3163da0aa81b": {
+      "event_id": "264f0949e6bb3163da0aa81b",
+      "canonical_url": "alljobs.teletalk.com.bd?job_primary_id=15748",
+      "source_url": "https://alljobs.teletalk.com.bd/?job_primary_id=15748",
+      "apply_url": "https://erlb.teletalk.com.bd/",
+      "source": "Teletalk",
+      "source_job_id": "15748",
+      "title": "Officer (Mild Hydrocracking)",
+      "company": "Eastern Refinery Limited(ERLB)",
+      "location": "",
+      "education": "",
+      "experience": "",
+      "salary": "",
+      "vacancy": "01",
+      "age": "",
+      "employment_type": "",
+      "workplace": "",
+      "application_method": "Online",
+      "career_category": "",
+      "display_fields": [],
+      "is_government": true,
+      "posted_date": "2026-12-15",
+      "deadline": "2027-01-14",
+      "score": 0,
+      "status": "published",
+      "selected_at": "2026-12-19T03:50:58.794929+06:00",
+      "published_at": "2026-12-19T03:50:58.794932+06:00",
+      "message_id": 3295
+    },
+    "917ef5ffa2b3f1c78981c125": {
+      "event_id": "917ef5ffa2b3f1c78981c125",
+      "canonical_url": "alljobs.teletalk.com.bd?job_primary_id=15749",
+      "source_url": "https://alljobs.teletalk.com.bd/?job_primary_id=15749",
+      "apply_url": "https://erlb.teletalk.com.bd/",
+      "source": "Teletalk",
+      "source_job_id": "15749",
+      "title": "Fire Officer",
+      "company": "Eastern Refinery Limited(ERLB)",
+      "location": "",
+      "education": "",
+      "experience": "",
+      "salary": "",
+      "vacancy": "01",
+      "age": "",
+      "employment_type": "",
+      "workplace": "",
+      "application_method": "Online",
+      "career_category": "",
+      "display_fields": [],
+      "is_government": true,
+      "posted_date": "2026-12-15",
+      "deadline": "2027-01-14",
+      "score": 0,
+      "status": "published",
+      "selected_at": "2026-12-19T03:51:00.221055+06:00",
+      "published_at": "2026-12-19T03:51:00.221057+06:00",
+      "message_id": 3296
+    },
+    "f2880da4983b958dc6305151": {
+      "event_id": "f2880da4983b958dc6305151",
+      "canonical_url": "alljobs.teletalk.com.bd?job_primary_id=15756",
+      "source_url": "https://alljobs.teletalk.com.bd/?job_primary_id=15756",
+      "apply_url": "http://brri.teletalk.com.bd/",
+      "source": "Teletalk",
+      "source_job_id": "15756",
+      "title": "Scientific Officer (SO) IWM",
+      "company": "Bangladesh Rice Research Institute (BRRI)",
+      "location": "",
+      "education": "",
+      "experience": "",
+      "salary": "",
+      "vacancy": "01",
+      "age": "",
+      "employment_type": "",
+      "workplace": "",
+      "application_method": "Online",
+      "career_category": "",
+      "display_fields": [],
+      "is_government": true,
+      "posted_date": "2026-12-15",
+      "deadline": "2027-01-11",
+      "score": 0,
+      "status": "published",
+      "selected_at": "2026-12-19T03:51:01.644424+06:00",
+      "published_at": "2026-12-19T03:51:01.644426+06:00",
+      "message_id": 3297
+    },
+    "d48c6b4b163b5230a1fb5957": {
+      "event_id": "d48c6b4b163b5230a1fb5957",
+      "canonical_url": "alljobs.teletalk.com.bd?job_primary_id=15750",
+      "source_url": "https://alljobs.teletalk.com.bd/?job_primary_id=15750",
+      "apply_url": "https://erlb.teletalk.com.bd/",
+      "source": "Teletalk",
+      "source_job_id": "15750",
+      "title": "Quality Control Officer",
+      "company": "Eastern Refinery Limited(ERLB)",
+      "location": "",
+      "education": "",
+      "experience": "",
+      "salary": "",
+      "vacancy": "01",
+      "age": "",
+      "employment_type": "",
+      "workplace": "",
+      "application_method": "Online",
+      "career_category": "",
+      "display_fields": [],
+      "is_government": true,
+      "posted_date": "2026-12-15",
+      "deadline": "2027-01-14",
+      "score": 0,
+      "status": "published",
+      "selected_at": "2026-12-19T03:51:03.083366+06:00",
+      "published_at": "2026-12-19T03:51:03.083368+06:00",
+      "message_id": 3298
+    },
+    "7af06a9d59f0e0462ddd5e82": {
+      "event_id": "7af06a9d59f0e0462ddd5e82",
+      "canonical_url": "alljobs.teletalk.com.bd?job_primary_id=15751",
+      "source_url": "https://alljobs.teletalk.com.bd/?job_primary_id=15751",
+      "apply_url": "https://erlb.teletalk.com.bd/",
+      "source": "Teletalk",
+      "source_job_id": "15751",
+      "title": "Officer (Technical Service)",
+      "company": "Eastern Refinery Limited(ERLB)",
+      "location": "",
+      "education": "",
+      "experience": "",
+      "salary": "",
+      "vacancy": "01",
+      "age": "",
+      "employment_type": "",
+      "workplace": "",
+      "application_method": "Online",
+      "career_category": "",
+      "display_fields": [],
+      "is_government": true,
+      "posted_date": "2026-12-15",
+      "deadline": "2027-01-14",
+      "score": 0,
+      "status": "published",
+      "selected_at": "2026-12-19T03:51:04.547298+06:00",
+      "published_at": "2026-12-19T03:51:04.547300+06:00",
+      "message_id": 3299
     }
   },
   "recent_titles": [
-    "sales representative",
-    "digital marketing intern",
-    "marketing executive",
-    "intern software development",
-    "sales service executive",
-    "field officer",
-    "field staff",
-    "mutation cum certificate assistant",
     "job",
     "certificate peshkar",
     "certificate assistant",
@@ -114637,8 +114909,13 @@
     "personnel officer",
     "officer construction",
     "officer project",
-    "officer computer and data processing"
+    "officer computer and data processing",
+    "officer mild hydrocracking",
+    "fire officer",
+    "scientific officer so iwm",
+    "quality control officer",
+    "officer technical service"
   ],
-  "last_run": "2026-12-18T23:38:18.712924+06:00",
+  "last_run": "2026-12-19T03:51:04.664840+06:00",
   "pipeline_version": "CareerNewsroom"
 }
