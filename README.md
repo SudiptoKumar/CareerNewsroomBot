@@ -25,6 +25,7 @@ Career updates selected for students and job seekers, published automatically.
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Career Newsroom phone screenshot" width="300" /> |
 
+
 </div>
 
 Source-backed salary is now mandatory in the Telegram JOB SNAPSHOT whenever the Bdjobs/Teletalk extractor has a salary value. AI presentation preferences can no longer silently omit salary. Deadline, posted date, and location remain protected display fields as well.
@@ -350,17 +351,16 @@ Telegram
 
 ## Private ranking model
 
-| Factor | Weight |
-|---|---:|
-| BBA/MBA eligibility | 25 |
-| Business career / role fit | 20 |
-| Career-stage fit | 15 |
-| Freshness | 15 |
-| Deadline usefulness | 10 |
-| Salary attractiveness | 5 |
-| Vacancy opportunity | 5 |
-| Information quality | 5 |
-| **Total** | **100** |
+- **BBA/MBA eligibility** — 25
+- **Business career / role fit** — 20
+- **Career-stage fit** — 15
+- **Freshness** — 15
+- **Deadline usefulness** — 10
+- **Salary attractiveness** — 5
+- **Vacancy opportunity** — 5
+- **Information quality** — 5
+- ****Total**** — **100**
+
 
 Government jobs use a separate source-specific score and never enter the private BBA/MBA gate.
 
@@ -639,12 +639,11 @@ After publishing, the Telegram `message_id`, deadline, canonical URL, and relate
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
@@ -654,14 +653,13 @@ After publishing, the Telegram `message_id`, deadline, canonical URL, and relate
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh career newsroom stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh career newsroom stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
