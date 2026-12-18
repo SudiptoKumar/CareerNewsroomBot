@@ -1,6 +1,31 @@
-# CareerNewsroom
+<div align="center">
 
-## Latest snapshot display fix
+<img src=".github/assets/logo.jpg" alt="Career Newsroom logo" width="112" height="112" />
+
+# Career Newsroom
+
+**Job and career news for Telegram.**
+
+Career updates selected for students and job seekers, published automatically.
+
+[![Live](https://img.shields.io/badge/Live-@CareerNewsroom-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://t.me/CareerNewsroom)
+[![Telegram%20Newsroom](https://img.shields.io/badge/Telegram%20Newsroom-111111?style=for-the-badge)](#tech-stack)
+
+**[Open Career Newsroom](https://t.me/CareerNewsroom)**
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.png" alt="Career Newsroom desktop screenshot" width="820" />
+
+| Phone |
+| :---: |
+| <img src=".github/assets/screenshot-phone.png" alt="Career Newsroom phone screenshot" width="300" /> |
+
+</div>
 
 Source-backed salary is now mandatory in the Telegram JOB SNAPSHOT whenever the Bdjobs/Teletalk extractor has a salary value. AI presentation preferences can no longer silently omit salary. Deadline, posted date, and location remain protected display fields as well.
 
@@ -606,3 +631,56 @@ Private snapshot minimum: 4 source-backed fields
 CareerNewsroom does not require a minimum number of posts per run. If only 4 qualifying jobs are found, it publishes 4. If none qualify, it publishes 0. A sparse run is a successful run.
 
 After publishing, the Telegram `message_id`, deadline, canonical URL, and related state are persisted in `news_state.json`; `posted_urls.txt` preserves deduplication history. The workflow uses fast-forward-only Git pushes, retries transient failures, and, when `origin/main` advances independently, reconciles the local state snapshot with remote state before retrying. It never force-pushes or silently discards state. A genuinely unrecoverable persistence failure keeps the workflow failed.
+
+## Privacy and safety
+
+- Bot tokens and API keys live in GitHub Actions secrets, never in the repository.
+- Only public channel posts are published; no reader data is collected.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Runtime | GitHub Actions |
+| Language | Python |
+| Publishing | Telegram Bot API |
+| Editorial AI | Cerebras |
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
+
+## Features
+
+| Feature | What it does |
+| --- | --- |
+| Discovery | Finds fresh career newsroom stories from trusted sources |
+| Editorial ranking | Scores and selects only high-value items |
+| Verification | Checks facts and sources before publishing |
+| Image cards | Clean photo cards with source branding |
+| Scheduling | Runs automatically on GitHub Actions |
+| Deduplication | Never repeats the same story |
+
+## How it works
+
+1. **Discover** — collect candidate stories from trusted sources.
+2. **Rank** — score relevance, freshness and materiality.
+3. **Verify** — check the facts against the source.
+4. **Publish** — post the selected stories to Telegram with image cards.
+
+## Setup
+
+Add the required secrets in GitHub Actions settings (bot token, channel and
+API keys named in the workflow file), then enable the workflow. Never commit
+secret values to the repository.
+
+## Project structure
+
+```text
+.github/workflows/   Scheduled publishing workflow
+*.py                 Discovery, ranking and publishing code
+README.md            This file
+```
+
