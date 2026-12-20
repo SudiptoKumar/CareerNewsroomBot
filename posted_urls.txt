@@ -2169,3 +2169,4 @@ alljobs.teletalk.com.bd?job_primary_id=15772
 alljobs.teletalk.com.bd?job_primary_id=15545
 alljobs.teletalk.com.bd?job_primary_id=15546
 alljobs.teletalk.com.bd?job_primary_id=15548
+bdjobs.com/h/details/1569073?ln=1
