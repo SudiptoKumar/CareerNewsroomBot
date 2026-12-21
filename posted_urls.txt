@@ -2217,3 +2217,5 @@ alljobs.teletalk.com.bd?job_primary_id=15565
 alljobs.teletalk.com.bd?job_primary_id=15569
 alljobs.teletalk.com.bd?job_primary_id=15571
 alljobs.teletalk.com.bd?job_primary_id=15573
+bdjobs.com/h/details/1569323?ln=1
+alljobs.teletalk.com.bd?job_primary_id=15575
